@@ -10,7 +10,7 @@ The question, then, is how to cheapen the costs of being long vol. One interesti
  
 ## Formosa callables
 
-A Formosa callable is a bond which may be redeemed (‘called’) by the issuer at par, at a series of pre-determined call dates. As such, a Formosa callabe can be viewed as a long bond position + embedded call option. Clearly, the value of the embedded call option increases with the amount of vol priced by the market (implied vol). This is because, all else equal, higher vol means a higher probability of the optionality being exercised profitably (i.e. the value of having the option to redeem at par increases with the probability that rates fall below the Formosa’s coupon).
+A Formosa callable is a bond which may be redeemed (‘called’) by the issuer at par, at a series of pre-determined call dates. As such, a Formosa callable can be viewed as a long bond position + embedded call option. Clearly, the value of the embedded call option increases with the amount of vol priced by the market (implied vol). This is because, all else equal, higher vol means a higher probability of the optionality being exercised profitably (i.e. the value of having the option to redeem at par increases with the probability that rates fall below the Formosa’s coupon).
  
 The problem is that the issuer might not want his fate tied to rates vol in this way. It might, in all reasonableness, not be something about which he has particularly strong beliefs. As such, the Formosa issuer commonly seeks to become short the precise type of optionality he is long. The latter is a kind of optionality whose value increases in proportion to (implied vol) x (proximity to next call date). E.g. a rise in 10 vol points 5 days away from the next call date, would imply a greater appreciation in the value of that optionality, than would the same rise 60 days from the next call date. The issuer must become short a structurally congruent type of optionality. 
  
@@ -20,16 +20,16 @@ Note also that the issuer has hereby converted his fixed rate obligation into a 
   
 ## Trading around Formosa hedging flows
  
-How might such hedging dynamics be ‘traded around’ as to cheapen the costs of being long vol? The answer to this question hinges on the dynamics of vega – or the sensitivity of the embedded options’ value to changes in implied volatility. The point is that this sensitivity is contingent on the prevailing levels of rates, relative to the implicit ‘strike’ of the Formosa. Generally speaking, the vega of an option is humped shape around the strike price. The intuition is that a unit increase in implied volatility should ‘count for more’ the nearer the option is to being in-the-money.
+How might such hedging dynamics be ‘traded around’ so as to cheapen the costs of being long vol? The answer to this question hinges on the dynamics of vega – or the sensitivity of the embedded options’ value to changes in implied volatility. The point is that this sensitivity is contingent on the prevailing levels of rates, relative to the implicit ‘strike’ of the Formosa. Generally speaking, the vega of an option is hump-shaped around the strike price. The intuition is that a unit increase in implied volatility should ‘count for more’ the nearer the option is to being in-the-money.
  
-Thus when prevailing rates are, say, marginally above the coupon of the Formosa (which just is the embedded option’s strike) the issuer’s ‘vega-notional’ will be large, and he will have to sell correspondingly large amounts of vol (by entering into Bermudean cancellables of appropriately sized notionals).
+Thus when prevailing rates are, say, marginally above the coupon of the Formosa (which just is the embedded option’s strike) the issuer’s ‘vega-notional’ will be large, and he will have to sell correspondingly large amounts of vol (by entering into Bermudan cancellables of appropriately sized notionals).
  
 The closer the level of rates gets to the Formosa’s coupon, the longer vega the issuer becomes, and the greater the vega notional he undertakes to sell. The effect of this selling is to bid down vol across the entire bottom right of the US rates vol surface (typically the forward rates underlying Formosa callables were long-expiry, long-tenor). Were the level of rates to fall below the Formosa's coupon, however, suddenly the issuer’s long vol exposure will begin to shrink, and, consequently, he will scramble to buy back vega (unwind his short vol hedges that are no longer needed). This will serve to bid up bottom-right vol.
  
 In principle, then, one could do the following:
  
 1.	Collate data on the various vintages of Formosa callables still ‘live’;
-2.	Identify a notionally large vintage; identify its coupon \ average coupon; 
+2.	Identify a notionally large vintage; identify its coupon / average coupon; 
 3.	When rates fall to near that coupon from the upside, go long bottom right vol (in anticipation of rates falling below that coupon);
 4.	Then, if rates do fall below that coupon, one enjoys vega PnL.
 

@@ -1,9 +1,6 @@
-[View the code the generated this analysis (Python Juypter Notebooks)](https://github.com/ALILODHI-cloud/UVAmacro.github.io/blob/main/post_3/analysis.ipynb)
+[View the code that generated this analysis (Python Jupyter Notebooks)](https://github.com/ALILODHI-cloud/Market-Notes/blob/main/post_3/analysis.ipynb)
 
 <head>
-  <script type="text/javascript" async
-    src="https://polyfill.io/v3/polyfill.min.js?features=es6">
-  </script>
   <script type="text/javascript" async
     src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
   </script>
@@ -51,7 +48,7 @@ In this section, we retain a linear regression framework, but select regressors 
 >I(X; Y) = (\text{prop of obs in which X=1 and Y=1}) \times \log \left( \frac{(\text{prop of obs in which X=1 and Y=1})}{(\text{prop of obs in which X=1) (prop of obs in which Y=1)}} \right)
 >$$
 >
->Because "prop of odds in which X=1" and "prop of odds in which Y=1" will both, naturally, be _basically_ equal to "prop of odds in which X=1 AND Y=1", the argument in the log term will be greater than 1 (e.g imagine 0.7 \ (0.7)*(0.7)), and thus the log term itself greater than 0. Therefore observation one will contribute positively to the MI score. Also, because "prop of obs in which X=1 and Y=1" is quite large, the positive contribution will be weighted quite heavily. The result is a large MI score. 
+>Because "prop of obs in which X=1" and "prop of obs in which Y=1" will both, naturally, be _basically_ equal to "prop of obs in which X=1 AND Y=1", the argument in the log term will be greater than 1 (e.g. imagine 0.7 / (0.7 × 0.7)), and thus the log term itself greater than 0. Therefore observation one will contribute positively to the MI score. Also, because "prop of obs in which X=1 and Y=1" is quite large, the positive contribution will be weighted quite heavily. The result is a large MI score. 
 >
 >We will also, however, have cases where, say, (X=1, Y=0). The summand would in this case be:
 >

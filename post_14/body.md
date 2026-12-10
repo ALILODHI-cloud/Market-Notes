@@ -1,6 +1,6 @@
 # Long July SOFR/FFR Basis
 
-We are going **long the July FFR-SOFR basis** at **-1bp**, targeting **+2bp**. The fixing is the calendar-month average of **EFFR minus SOFR**; a negative basis means SOFR is rich to Fed Funds, i.e. secured funding is tight. The thesis has three parts: (1) at -1 July funding is priced to be tight; (2) the time series structure of the basis implies a July fair-value > -1; (3) qualitatively, the funding backdrop in fact looks soft.
+We are going **long the July FFR-SOFR basis** at **-1bp**, targeting **+2bp**. The fixing is the calendar-month average of **EFFR minus SOFR**; a negative basis means SOFR is rich to Fed Funds, i.e. secured funding is tight. The thesis has three parts: (1) at -1, July funding is priced to be tight; (2) the time series structure of the basis implies a July fair-value > -1; (3) qualitatively, the funding backdrop in fact looks soft.
 
 ## (1) At -1, July funding conditions are priced to be tight 
 
@@ -26,11 +26,11 @@ Recent realized funding has already normalized: May printed +4.25bp, June +0.22b
 
 ![Reserve demand curve](figures/figure1.svg)
 
-The softness of prevailing funding conditions is best demonstrated by the above figure. Since March 1st, reserve levels have declined to ~11% of bank assets - while SOFR has remained broadly in-line with IORB. In contrast, October/November 2025 saw similiar reserve levels coincide with SOFR 10-30bps richer than IORB. Hence, for the same level of reserves, funding conditions today are markedly softer than before. 
+The softness of prevailing funding conditions is best demonstrated by the above figure. Since March 1st, reserve levels have declined to ~11% of bank assets - while SOFR has remained broadly in-line with IORB. In contrast, October/November 2025 saw similar reserve levels coincide with SOFR 10-30bps richer than IORB. Hence, for the same level of reserves, funding conditions today are markedly softer than before. 
 
-This flattening of the reserve demand curve is best explained by the FED's 'e-SLR' reform instituted in November 2025 (see https://www.federalreserve.gov/newsevents/pressreleases/bcreg20251125b.htm).
+This flattening of the reserve demand curve is best explained by the Fed's 'e-SLR' reform instituted in November 2025 (see https://www.federalreserve.gov/newsevents/pressreleases/bcreg20251125b.htm).
 
-Banks face two parallel capital regimes: a **risk-based** one (capital ÷ risk-weighted assets) and a **leverage** one (capital ÷ total leverage exposure). For the eight US GSIBs the leverage requirement carried a flat **2%** add-on on top of the 3% minimum (= 5%). The November 2025 reform replaced that flat 2% with **50% of each bank's GSIB surcharge** — the surcharge being the extra, risk-based capital charge scaled to a bank's systemic importance — so the requirement now scales by bank rather than a one-size-fits-all 2%. The effective leverage minimum fell from **5% to ~3.5–4.25%**, for most GSIBs, with the explicit aim of returning the e-SLR to a **backstop** rather than a binding constraint. The effect: expanded dealer balance-sheet capacity to engage in treasury intermediation.
+Banks face two parallel capital regimes: a **risk-based** one (capital ÷ risk-weighted assets) and a **leverage** one (capital ÷ total leverage exposure). For the eight US GSIBs the leverage requirement carried a flat **2%** add-on on top of the 3% minimum (= 5%). The November 2025 reform replaced that flat 2% with **50% of each bank's GSIB surcharge** — the surcharge being the extra, risk-based capital charge scaled to a bank's systemic importance — so the requirement now scales by bank rather than a one-size-fits-all 2%. The effective leverage minimum fell from **5% to ~3.5–4.25%** for most GSIBs, with the explicit aim of returning the e-SLR to a **backstop** rather than a binding constraint. The effect: expanded dealer balance-sheet capacity to engage in treasury intermediation.
 
 But how much intermediation capacity remains? A bank's **maximum allowable TLE = Tier-1 capital ÷ minimum (eSLR) leverage ratio**. Under the most pessimistic case for capital — banks return excess capital down to the **minimum required by the (binding) risk-based requirement** — divided by the **new lower eSLR minimum**, we get a conservative TLE ceiling; subtracting **current (observed) TLE** yields remaining capacity:
 
@@ -46,6 +46,6 @@ Other considerations:
 
 (1) Dealers are increasingly short treasury futures to hedge growing treasury inventories. Economically this is equivalent to a basis trade. However dealers can borrow at tri-party which is generally lower than GC (the rate at which leveraged players borrow). Hence the basis is likely to compress below a level where it is profitable for leveraged players to engage in the basis trade themselves. This necessarily implies less upward pressure on SOFR. 
 
-(2) Rates are higher --> MBS duration is extended --> asset managers reduce long duration exposure by trimming long treasury futures positioning. This reduces the relative richness of treasury futures vs cash treasuries, thereby further compressing the basis - and further reducing its attractivness to leveraged players. Again, less upward pressure on SOFR.
+(2) Rates are higher --> MBS duration is extended --> asset managers reduce long duration exposure by trimming long treasury futures positioning. This reduces the relative richness of treasury futures vs cash treasuries, thereby further compressing the basis - and further reducing its attractiveness to leveraged players. Again, less upward pressure on SOFR.
 
 ### Ali Lodhi

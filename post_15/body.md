@@ -2,7 +2,7 @@
 
 Following the onset of the Iran conflict, the Dec-27 - Dec-26 curve traded through four regimes. We define each regime in terms of (i) whether Dec-26 rallied or sold off; and (ii) whether the Dec-26/Dec-27 curve steepened or flattened, and then whether bullishly or bearishly. The question in each regime is whether the realised duration outcome was "better" expressed outright in Dec-26, or through the curve. Specifically: which expression delivered the better ratio of total return to absolute maximum drawdown?
 
-We like curve trades when they express an outright duration view asymmetrically. Suppose over the full sample duration rallies, and the curve bull steepens. However on bad days when duration sells-off, the curve also steepens - just this  time, bear steepens. Thus, over the full sample a steepener is long duration, and also provides a cushion against hawkish shocks along the way. The problem is that curve behaviour can flip across bull/bear days: over the full sample we could have bull steepening, yet upon hawkish duration shocks we could have, say, bear flattening. 
+We like curve trades when they express an outright duration view asymmetrically. Suppose over the full sample duration rallies, and the curve bull steepens. However on bad days when duration sells off, the curve also steepens - just this time, bear steepens. Thus, over the full sample a steepener is long duration, and also provides a cushion against hawkish shocks along the way. The problem is that curve behaviour can flip across bull/bear days: over the full sample we could have bull steepening, yet upon hawkish duration shocks we could have, say, bear flattening. 
 
 I need to know a priori: the curve behaviour that my modal duration view corresponds to, but also the curve behavior I can expect on days in which duration moves contrary to my modal view. Is this all possible with a sufficiently fine-tuned economic logic? That is a subject for later. Right now we focus on whether curve trades were "better" (defined in terms of total return / abs(max DD)) ways of expressing duration views than outright ones - in SONIA 3M pricing since the onset of the Iran conflict. 
 
@@ -12,7 +12,7 @@ I need to know a priori: the curve behaviour that my modal duration view corresp
 
 We use ICE 3M SONIA futures J8Z26 (Dec-26) and J8Z27 (Dec-27). The spread is Dec27 minus Dec26 in basis points. The sample runs from 2 March 2026, the first post-weekend session after the shock, through 29 June.
 
-Phases are defined as follows:
+Phase returns run from the close before each window (Phase I from the 2 March close); the level moves quoted are first-to-last close within each window. The phases are defined below.
 
 ---
 
@@ -68,10 +68,10 @@ The five worst outright sessions:
 | 26 Mar | −11.5 | +0.5 | +11.5 | Bear steepening |
 | 13 Apr | −7.5 | −2.5 | +7.5 | Bear flattening |
 | 9 Apr | −5.5 | +2.0 | +5.5 | Bear steepening |
-| 4 Apr | −4.0 | −3.0 | +4.0 | Bear flattening |
+| 2 Apr | −4.0 | −3.0 | +4.0 | Bear flattening |
 
 Two of the five worst days steepened — 26 March and 9 April. On those two the outright lost −17 bp while the steepener earned +2.5 bp. On the three that bear-flattened, outright lost −25 bp and the steepener lost −7 bp. 
-**This is the phase where the curve nearly matches outright on total return / abs(max DD) (3.3 vs 3.7) at less than a quarter of the max drawdown**. 
+**This is the phase where the curve nearly matches outright on total return / abs(max DD) (3.3 vs 3.7) at about a quarter of the max drawdown**. 
 
 ---
 
@@ -132,7 +132,7 @@ Two of five worst days had the right curve; three did not. On the two correct da
 | **III** | Bear + bear steep | 32% | 50% | 2.1 | **2.1** | 1.0× |
 | **IV** | Bull + bull flat | 30% | 33% | **2.6** | 0.4 | 6.5× |
 
-Ultimately, outright duration expressions were optimal in each phase. That is: curve behaviour along the realised path didn't match curve behaviour on days when Dec-26 moved unfavorably (on sufficiently many occasions, or rather on those occasions where it really mattered - namely when the outright Dec-26 trade drew down most extremely) for curve trades to outperform outright trades on a total return / abs(max DD) basis. 
+Ultimately, outright duration expressions were at least as good as the curve in every phase, and strictly better in three of the four. That is: curve behaviour along the realised path didn't match curve behaviour on days when Dec-26 moved unfavorably (on sufficiently many occasions, or rather on those occasions where it really mattered - namely when the outright Dec-26 trade drew down most extremely) for curve trades to outperform outright trades on a total return / abs(max DD) basis. 
 
 "Son"-ia - just express duration views outright. 
 
