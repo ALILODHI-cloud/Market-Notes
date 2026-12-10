@@ -1,6 +1,6 @@
 # Trade Update: Closing our BoE−ECB Dec-26 flattener for +9.0bps
 
-On 28 July 2026 we opened the Dec-26 UK−EUR relative-policy flattener described in [post_17](post_17/body.md). Today, our target was hit (-4.5bps), and we are closing the position (4th august 2026 put it in the usual place right). 
+On 28 July 2026 we opened the Dec-26 UK−EUR relative-policy flattener described in [post_17](post_17/body.md). On 4 August 2026 our target was hit (-4.5bps), and we are closing the position.
 
 ### Trade summary
 
@@ -15,7 +15,7 @@ On 28 July 2026 we opened the Dec-26 UK−EUR relative-policy flattener describe
 | **Worst mark** | | **−$37.50** (29 Jul, relative **+6.0 bp**) |
 | **Stop** | +8.5 bp relative | Never threatened |
 
-Proceeds from the [Mar-27/Mar-28 SOFR steepener close](post_16/body.md) (+$212.50) were rolled into this entry. Cumulative realised across the two rolls: **+$437.50**.
+Proceeds from the [Mar-27/Mar-28 SOFR steepener close](post_16/body.md) (+$212.50) were rolled into this entry. Cumulative realised gains: **+$437.50** (+$212.50 + $225.00).
 
 ### Legs: level → change
 
