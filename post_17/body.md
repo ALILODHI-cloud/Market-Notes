@@ -1,6 +1,6 @@
 # Long BoE vs ECB Dec-26 @ +4.5bps
 
-We are opening a Long BOE vs ECB Dec 26 trade @ **+4.5bps** (quoted in terms of cumulative pricing relative to respective policy rates); target: −4.5bps; stop: +8.5bps. BOE is priced more hawkishly through year-end at 29bps vs ECB at 24.5. This trade is orthogonal to energy prices. The BOE has been immeasurably more dovish in their guidance than the ECB (see Bailey's suggestion that the market's repricing has done much of the BOEs work for it, already). Additionally, the BOE is operating against a considerably weaker macro backdrop and policy rate relative to neutral. Thus whether energy sells off/rallies, BOE pricing should sell off less/rally more.
+We are opening a Long BOE vs ECB Dec 26 trade @ **+4.5bps** (quoted in terms of cumulative pricing relative to respective policy rates); target: −4.5bps; stop: +8.5bps. BOE is priced more hawkishly through year-end at 29bps vs ECB at 24.5. This trade is orthogonal to energy prices. The BOE has been immeasurably more dovish in their guidance than the ECB (see Bailey's suggestion that the market's repricing has done much of the BOE's work for it, already). Additionally, the BOE is operating against a considerably weaker macro backdrop and policy rate relative to neutral. Thus whether energy sells off/rallies, BOE pricing should sell off less/rally more.
 
 ### Entry (28 Jul 2026 EOD)
 
